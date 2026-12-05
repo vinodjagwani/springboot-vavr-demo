@@ -2,8 +2,6 @@
 
 Customer registration and order quote API built with Spring Boot and Vavr: immutable collections, `Option`, `Either`, `Try`, `Validation`, tuples, `For` and `Match`.
 
-See [ARTICLE.md](ARTICLE.md) for why and how. Examples of further Vavr features are in `src/test/java/com/example/vavrdemo/patterns`.
-
 ## Layout
 
 | Package under `com.example.vavrdemo` | Contents |
